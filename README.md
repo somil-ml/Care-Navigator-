@@ -5,7 +5,7 @@ GENISYS '27, Problem Statement 03. **Team X**: Somil, Naitik Verma, Tanush Sharm
 Administrative help only. No diagnosis, prescriptions, treatment advice or emergency triage. Synthetic data only. Not a real provider or emergency service.
 
 ## Architecture
-```
+```a
 Web app (Next.js) / WhatsApp webhook  ->  FastAPI  ->  LangGraph orchestrator
 intake -> route -> search -> [PATIENT APPROVAL: graph pauses] -> book -> verify -> remind
             |          |                                  |         \-> unavailable: back to search (re-plan)
